@@ -1,4 +1,4 @@
-# Real-Time Hand Gesture Recognition Studio
+# PosePop — Real-Time Hand Gesture Recognition
 
 A desktop computer vision application that recognizes custom, static hand poses from a webcam and displays an associated image or GIF. The pipeline combines **MediaPipe Tasks**, geometric landmark features, and distance-based template matching.
 
