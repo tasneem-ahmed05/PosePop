@@ -1,0 +1,25 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Runtime models, downloads, and personal image/pose data
+*.task
+*.download
+*.tmp
+/meme_library/
+
+# Local backups, packaging output, and editor settings
+/.backup*/
+/github_upload/
+*.zip
+.vscode/
+.idea/
+.env
+.env.*
+
+# Separate video-controller project in the local workspace
+/hand_gesture_video_control_clean.py
+/requirements.txt
